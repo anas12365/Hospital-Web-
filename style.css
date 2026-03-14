@@ -1,0 +1,566 @@
+:root {
+    --white: #fff;
+    --black: #000;
+    --primary: #0d6efd;
+    --bg-big: #f6faff;
+    --gray: #6c757d;
+    --light-gray: #f8f9fa;
+    --light-red: #ffe8e8;
+    --light-blue: #f6faff;
+    --light-green: #c1e3f5;
+    --blue: #9fbde6be;
+    --ca: #b9d5f7;
+    --ico :#0d4992;
+    --purple: #6f42c1;
+    --footer: #87aad4;
+
+
+}
+.bg-purple {
+    background-color: var(--purple);
+}
+.bg-ca {
+    background-color: var(--ca);
+}
+.bg-ico {
+    background-color: var(--ico);
+}
+
+.text-blue {
+    color: var(--primary);
+}
+
+.bg-blue {
+    background-color: var(--blue);
+
+}
+
+.bg-light-green {
+    background-color: var(--light-green);
+}
+
+.bg-light-red {
+    background-color: var(--light-red);
+}
+
+.bg-light-blue {
+    background-color: var(--light-blue);
+}
+
+.grad {
+    background-image: linear-gradient(to right, #0d6efd, #8fc9d6);
+}
+
+.size {
+    font-weight: 600;
+    font-family: Inter, sans-serif !important;
+}
+
+.size-2 {
+    font-weight: 5;
+    font-family: Inter, sans-serif !important;
+}
+
+.bg-big {
+    background-color: var(--bg-big);
+}
+
+.text-light-gray {
+    color: var(--light-gray);
+}
+
+.text-gray {
+    color: var(--gray);
+}
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, sans-serif !important;
+
+
+}
+
+
+.holographic-card {
+
+
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    transition: all 0.5s ease;
+}
+
+.holographic-card h2 {
+    color: rgba(217, 232, 232, 0.138);
+    font-size: 2rem;
+    position: relative;
+    z-index: 2;
+}
+
+.holographic-card::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(0deg,
+            transparent,
+            transparent 30%,
+            rgba(231, 224, 224, 0.599));
+    transform: rotate(-90deg);
+    transition: all 0.3s ease;
+    opacity: 0;
+}
+
+.holographic-card:hover {
+
+    box-shadow: 0 0 20px rgba(149, 156, 156, 0);
+}
+
+.holographic-card:hover::before {
+    opacity: 1;
+    transform: rotate(-90deg) translateY(120%);
+}
+
+h1,
+h2,
+h3 {
+    font-family: Inter, sans-serif !important;
+    font-weight: 700;
+}
+
+ul,
+.btn {
+    list-style: none;
+    font-weight: 400 ! important;
+}
+
+.bg-img {
+    background: url(/imges/imgi_20_banner-img.png) right top no-repeat;
+    margin: auto;
+    max-width: 1600px;
+    width: 100%;
+    height: 60rem;
+
+}
+.bg-img-2 {
+   background-image: linear-gradient(90.08deg, #0e82fd .09%, #06aed4 70.28%);
+   background-position: right top;
+    background-repeat: no-repeat;
+    border-radius: 6px;
+    padding: 40px 0 0 80px;
+    position: relative;
+}
+
+
+
+.mt-2 {
+    margin-top: 10rem !important;
+}
+
+.logo {
+    width: 200px;
+    height: 100px;
+}
+
+.text-black {
+    color: var(--black);
+}
+
+.bg-primary {
+    background-color: var(--primary);
+
+}
+
+.bg-white {
+    background-color: var(--white);
+}
+
+.text-white {
+    color: var(--white);
+}
+
+.height-9 {
+
+    height: 9rem;
+}
+
+.btn {
+    border-radius: 50px;
+    padding: .5rem .85rem;
+    font-size: 14px;
+    transition: all .5s;
+    font-weight: 500;
+    min-width: 6rem;
+
+}
+
+.icon {
+
+    padding-bottom: 80px;
+    padding-right: 20px;
+
+
+
+
+}
+
+.div-regular {
+    position: absolute;
+    top: 38%;
+    left: 28%;
+
+}
+
+.div-card {
+    position: absolute;
+    top: 38%;
+    left: 80%;
+
+}
+
+.div-images {
+    position: relative;
+    top: 69%;
+    left: 79%;
+    z-index: 10;
+
+}
+
+.input-3 {
+    width: 51rem;
+}
+
+.w-h-card-3 {
+    width: 100px;
+    height: 72px;
+}
+
+.a-owl:hover img {
+    animation: flipInY 1s;
+    filter: brightness(1) contrast(10000%);
+    background-color: var(--primary) !important;
+
+}
+
+.a-owl img {
+    background-color: #e2edff;
+
+}
+
+
+.a img {
+    background-color: #f2edfe !important;
+    border-radius: 10px;
+}
+
+.a:hover img {
+
+     background-color: #ffe8e8 ;
+    transform: rotateY(360deg);
+   transition: all 1s;
+}
+
+.owl-carousel .owl-stage:after {
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 2
+}
+
+.a1:hover {
+    background-color: #f2edfe;
+    transition: all .5s;
+}
+
+.b img {
+    background-color: #f1faf3 !important;
+    border-radius: 20px;
+}
+
+.b:hover img {
+     background-color: #ffe8e8 ;
+    transform: rotateY(360deg);
+   transition: all 1s;
+}
+
+.b1:hover {
+    background-color: #f1faf3;
+    transition: all .5s;
+}
+
+.c img {
+    background-color: #e9f8fb !important;
+    border-radius: 20px;
+}
+
+.c:hover img {
+     background-color: #ffe8e8 ;
+    transform: rotateY(360deg);
+   transition: all 1;
+}
+
+.c1:hover {
+    background-color: #e9f8fb;
+    transition: all .5s;
+
+}
+
+.d img {
+    background-color: #ffe8e8 !important;
+    border-radius: 20px;
+}
+
+.d:hover img {
+    background-color: #ffe8e8 ;
+    transform: rotateY(360deg);
+   transition: all 1s;
+}
+    
+
+.d1:hover {
+    background-color: #ffe8e8;
+    transition: all .5s;
+}
+
+.e img {
+    background-color: #e9f5f4 !important;
+    border-radius: 20px;
+}
+
+.e:hover img {
+     background-color: #ffe8e8 ;
+    transform: rotateY(360deg);
+   transition: all 1s;
+}
+
+.e1:hover {
+    background-color: #e9f5f4;
+    transition: all .5s;
+}
+
+.f img {
+    background-color: #fcebf5 !important;
+    border-radius: 20px;
+}
+
+.f:hover img {
+    background-color: #ffe8e8 ;
+    transform: rotateY(360deg);
+   transition: all 1s;
+}
+
+.f1:hover {
+    background-color: #fcebf5;
+    transition: all .5s;
+}
+
+.g img {
+    background-color: #fcefea !important;
+    border-radius: 20px;
+}
+
+.g:hover img {
+    background-color: #ffe8e8 ;
+    transform: rotateY(360deg);
+   transition: all 1s;
+}
+
+.g1:hover {
+    background-color: #fcefea;
+    transition: all .5s;
+}
+
+.card-title:hover {
+    color: var(--primary);
+    transition: all .5s;
+}
+
+.plana:hover {
+    color: var(--white);
+    background-color: var(--primary);
+    transition: all .5s;
+}
+
+
+.rot:hover .bg-white {
+
+    transform: rotate(90deg);
+    transition: .5s;
+}
+
+.ic:hover {
+    color: var(--white);
+
+    transition: all .5s;
+}
+
+.plana:hover i {
+    color: var(--white);
+    transition: all .5s;
+}
+
+.plana:hover .button1 {
+    color: var(--black);
+    background-color: var(--white);
+    border-radius: 50px;
+    transition: all .3s;
+    
+
+}
+
+/* 3. Border Reveal */
+.btn-border-reveal {
+    background-color: transparent;
+    z-index: 1;
+    overflow: hidden;
+    position: relative;
+}
+
+.btn-border-reveal::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-image: linear-gradient(to right, #0d6efd, #95d0d3);
+    transition: width 0.3s ease;
+    z-index: -1;
+}
+
+.btn-border-reveal:hover::after {
+    width: 100%;
+}
+
+.btn-border-reveal:hover {
+    color: white;
+}
+.bg-rotate {
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+
+.bg-box {
+  position: absolute;
+  inset: 0;
+  background: white;
+  border-radius: 15px;
+  transition: .6s;
+  z-index: 1;
+}
+
+.bg-rotate img.icon {
+  position: relative;
+  z-index: 2; 
+  width: 60px;
+  height: 60px;
+  padding: 10px;
+}
+
+.rot:hover .bg-box {
+  transform: rotate(90deg);
+}
+
+.x {
+  display: flex;
+  position: relative;
+  top: 100%;
+  left: 40%;
+  
+  transform: translate(-50%, -50%);
+}
+
+.x .y {
+  margin: 0 10px;
+  list-style: none;
+}
+
+.x .y a {
+  width: 50px;
+  height: 50px;
+  background-color: #e7f0fb;
+  text-align: center;
+  line-height: 50px;
+  font-size: 35px;
+  margin: 100px 0px 10px 10px;
+  display: block;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+  border: 3px solid #e7f0fb;
+  z-index: 1;
+}
+
+.x .y a .icon {
+  position: relative;
+  color: #262626;
+  transition: .5s;
+  z-index: 3;
+}
+
+.x .y a:hover .icon {
+  color: #fff;
+  transform: rotateY(360deg);
+}
+
+.x .y a:before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0%;
+  width: 100%;
+  height: 100%;
+  background: black;
+  transition: .01s;
+  z-index: 2;
+}
+
+.x .y a:hover:before {
+  top: 0;
+}
+
+.x .y:nth-child(1) a:before{
+  background: black;
+}
+
+.x .y:nth-child(2) a:before{
+  background: black;
+}
+
+.x .y:nth-child(3) a:before {
+  background: black;
+}
+
+.x .y:nth-child(4) a:before {
+  background: black;
+}
+.card-img-top {
+  transition: transform 0.5s ease; /* حركة ناعمة */
+}
+
+.col:hover .card-img-top {
+  transform: scale(1.2); /* الصورة تكبر */
+}
+
+
+/* .m :hover img {
+   transform: rotateY(360deg);
+   transition: all .5s;
+
+} */
+   
+
+

@@ -1,0 +1,153 @@
+:root {
+    --white: #fff;
+    --black: #000;
+    --primary: #0d6efd;
+    --bg-big: #e7f0fb;
+    --gray: #6c757d;
+    --light-gray: #f8f9fa;
+    --light-red: #ffe8e8;
+    --light-blue: #f6faff;
+    --light-green: #d5f3e6;
+    --green: #1f661b;
+    --blue: #2d61abbe;
+    --bink:#dd2590;
+   --purple: #6f42c1;
+   --footer: #95acc8;
+
+
+
+}
+.carda {
+   left: 27rem;
+   top: 74rem;
+   position: absolute;
+}
+.bg-footer {
+    background-color: var(--footer);
+}
+.bg-purple {
+    background-color: var(--purple);
+}
+.text-bink {
+    color: var(--bink);
+}
+.text-green {
+    color: var(--green);
+}
+.bg-big {
+    background-color: var(--bg-big);
+}
+
+.text-blue {
+    color: var(--primary);
+}
+
+.text-gray {
+    color: var(--gray);
+}
+.bg-gray {
+    background-color : rgb(229, 229, 239);
+}
+
+.bg-blue {
+    background-color: var(--blue);
+
+}
+
+.bg-light-green {
+    background-color: var(--light-green);
+}
+
+.bg-light-red {
+    background-color: var(--light-red);
+}
+
+.bg-light-blue {
+    background-color: var(--light-blue);
+}
+.grad {
+    background-image: linear-gradient(to right, #0d6efd, #8fc9d6);
+}
+.logo {
+    width: 200px;
+    height: 100px;
+}
+.img-profile {
+    width: 90px;
+    height: 90px;
+    top: 5%;
+    left: 35%;
+}
+.a {
+  display: flex;
+  position: relative;
+  top: 100%;
+  left: 40%;
+  
+  transform: translate(-50%, -50%);
+}
+
+.a .b {
+  margin: 0 10px;
+  list-style: none;
+}
+
+.a .b a {
+  width: 50px;
+  height: 50px;
+  background-color: #e7f0fb;
+  text-align: center;
+  line-height: 50px;
+  font-size: 35px;
+  margin: 100px 0px 10px 10px;
+  display: block;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+  border: 3px solid #e7f0fb;
+  z-index: 1;
+}
+
+.a .b a .icon {
+  position: relative;
+  color: #262626;
+  transition: .5s;
+  z-index: 3;
+}
+
+.a .b a:hover .icon {
+  color: #fff;
+  transform: rotateY(360deg);
+}
+
+.a .b a:before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0%;
+  width: 100%;
+  height: 100%;
+  background: black;
+  transition: .01s;
+  z-index: 2;
+}
+
+.a .b a:hover:before {
+  top: 0;
+}
+
+.a .b:nth-child(1) a:before{
+  background: black;
+}
+
+.a .b:nth-child(2) a:before{
+  background: black;
+}
+
+.a .b:nth-child(3) a:before {
+  background: black;
+}
+
+.a .b:nth-child(4) a:before {
+  background: black;
+}

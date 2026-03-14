@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="OwlCarousel2-2.3.4/dist/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="OwlCarousel2-2.3.4/dist/assets/owl.theme.default.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css"
+        integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+    <link rel="stylesheet" href="dash_board.css">
+</head>
+
+<body>
+    <section>
+        <nav class=" bg-white shadow-sm sticky-top ">
+            <div class="navbar d-flex justify-content-between container">
+                <img src="/imges/imgi_1_logo-D7ILE4zi.svg" alt="" class="logo">
+                <ul class="d-flex gap-3 align-items-center list-unstyled m-0 p-2">
+                    <li><a href="index.html" class="text-black text-decoration-none text-primary">Home</a><i
+                            class="bi bi-chevron-down  p-1"></i>
+                    </li>
+                    <li><a href="Doctor.html" class="text-black text-decoration-none">Doctors</a><i
+                            class="bi bi-chevron-down  p-1"></i></li>
+                    <li><a href="dash_board.html" class="text-black text-decoration-none">Patients</a><i
+                            class="bi bi-chevron-down p-1 "></i></li>
+                    <li><a href="#" class="text-black text-decoration-none">pharmacy</a><i
+                            class="bi bi-chevron-down  p-1"></i></li>
+                    <li><a href="#" class="text-black text-decoration-none">pages</a><i
+                            class="bi bi-chevron-down p-1"></i>
+                    </li>
+                    <li><a href="#" class="text-black text-decoration-none">Blog</a><i
+                            class="bi bi-chevron-down  p-1"></i>
+                    </li>
+                    <li><a href="#" class="text-black text-decoration-none">Admin</a><i
+                            class="bi bi-chevron-down  p-1"></i>
+                    </li>
+                </ul>
+
+                <div class="d-flex gap-1 align-items-center">
+
+                    <a href="#"><i class="bi bi-search text-black px-3"></i></a>
+                    <div class="d-flex gap-1 align-items-center me-2">
+
+                        <a href="#"><i class="bi bi-brightness-low text-success px-1 bg-gray rounded-pill  "></i></a>
+                    </div>
+                    <i class="bi bi-bell  px-2 bg-gray p-1 me-2 rounded-pill"></i>
+                    <i class="bi bi-chat-right-text  px-2 bg-gray p-1 me-2  rounded-pill"></i>
+                    <i class="bi bi-cart2  px-2 bg-gray p-1 me-2  rounded-pill"></i>
+                    <img src="/imges/imgi_25_doctor-profile-img.jpg" alt="" class="rounded-circle" width="40px" height="40px">
+
+                </div>
+            </div>
+        </nav>
+        <section>
+            <div class="bg-big pb-5 ">
+                <div class="container">
+                    <div class="  pt-4 ">
+                        <div class="d-flex justify-content-center align-items-center">
+                            <i class="bi bi-house-fill  text-primary"></i>
+                            <i class="bi bi-chevron-right "></i>
+                            <h4 class="text-gray">Doctor</h4>
+                            <i class="bi bi-chevron-right "></i>
+                            <h4 class="text-gray">Dashboard</h4>
+                        </div>
+                        <div class=" justify-content-center align-items-center text-center">
+                            <h2 class="fw-bold">Doctor Grid</h2>
+
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+        <section class="container mt-5 d-flex ">
+            <div class="card" style="width: 18rem ; height: 70rem">
+                <img src="empty-blue-backdrop.webp" class="card-img-top position-relative" height="100px" alt="...">
+                <div class="card-body text-center ">
+                    <div class="position-absolute  img-profile mb-5 ">
+                        <img src="/imges/imgi_25_doctor-profile-img.jpg" class="rounded-circle img-profile border-white "
+                            alt="">
+                    </div>
+                    <h5 class="card-title mt-5">Dr Edalin Hendry</h5>
+                    <p class="card-text">BDS, MDS - Oral & Maxillofacial Surgery</p>
+                    <p class=" justify-content-center align-items-center border border-gray rounded-pill "><i
+                            class="bi bi-dot text-primary "></i>Dintist</p>
+
+                </div>
+                <div class="px-4">
+                    <h5>Availability <span class="text-danger">*</span></h5>
+                    <div class="input-group mb-3">
+
+                        <select class="form-select" id="inputGroupSelect01">
+                            <option selected>I am Available Now
+                            </option>
+                            <option value="1">No Available</option>
+
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <div class="m-0 p-0" id="btns">
+                        <div class=" rounded-pill mt-2 mb-1"><button class="btn btn-primary w-100"> <i
+                                    class="bi bi-border-all pe-1"></i> Dashboard</button> </div>
+                        <div class=" rounded-pill mt-2 mb-1"> <button class="btn btn-primary w-100"><i
+                                    class="bi bi-calendar2-check-fill pe-1"></i> Requests</button></div>
+                        <div class=" rounded-pill mt-2 mb-1"> <button class="btn btn-primary w-100"><i
+                                    class="bi bi-calendar2-week-fill pe-1"></i>Appointments</button></div>
+                        <div class=" rounded-pill mt-2 mb-1"><button class="btn btn-primary w-100"><i
+                                    class="bi bi-calendar2-minus-fill pe-1"></i> Available</button></div>
+                        <div class=" rounded-pill mt-2 mb-1"><button class="btn btn-primary w-100"><i
+                                    class="bi bi-person-fill pe-1"></i> My Patients</button></div>
+                        <div class=" rounded-pill mt-2 mb-1"><button class="btn btn-primary w-100"><i
+                                    class="bi bi-stopwatch pe-1"></i> Specialities & Services</button></div>
+                        <div class=" rounded-pill mt-2 mb-1"><button class="btn btn-primary w-100"><i
+                                    class="bi bi-star-fill pe-1"></i> Reviews</button></div>
+                        <div class=" rounded-pill mt-2 mb-1"><button class="btn btn-primary w-100"><i
+                                    class="bi bi-person-fill pe-1"></i> Accounts</button></div>
+                        <div class=" rounded-pill mt-2 mb-1"><button class="btn btn-primary w-100"><i
+                                    class="bi bi-journal pe-1"></i> Invoices</button></div>
+                        <div class=" rounded-pill mt-2 mb-1"><button class="btn btn-primary w-100"><i
+                                    class="bi bi-aspect-ratio-fill pe-1"></i> Payout settings</button></div>
+                        <div class=" rounded-pill mt-2 mb-1"><button class="btn btn-primary w-100"><i
+                                    class="bi bi-chat-dots-fill pe-1"></i>Messages</button></div>
+                        <div class=" rounded-pill mt-2 mb-1"><button class="btn btn-primary w-100"><i
+                                    class="bi bi-gear-fill pe-1"></i> profile settings</button></div>
+                        <div class=" rounded-pill mt-2 mb-1"><button class="btn btn-primary w-100"><i
+                                    class="bi bi-octagon-half pe-1"></i> Soical Media</button></div>
+                        <div class=" rounded-pill mt-2 mb-1"><button class="btn btn-primary w-100"><i
+                                    class="bi bi-key-fill pe-1"></i> cahnge password</button></div>
+                        <div class=" rounded-pill mt-2 mb-1"><button class="btn btn-primary w-100"><i
+                                    class="bi bi-box-arrow-left"></i> Dashboard</button></div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-9 ms-4">
+                <div class="row m-0 p-0" id="content">
+                    <!-- ********************** page1 ****************************** -->
+                    <div>
+                        <div class="d-flex">
+                            <div class="me-4 ">
+                                <div class="card mb-3 mt-2" style="width: 300px;">
+                                    <div class="card-body d-flex">
+                                        <div>
+                                            <h5 class="card-title">Total Patients</h5>
+                                            <h5 class="card-text">978</h5>
+                                            <p class="text-success"><i class="bi bi-arrow-up"></i>15% From Last week</p>
+                                        </div>
+                                        <div class="position-absolute top-0 bg-gray m-3  p-3 mt-4 end-0">
+                                            <img src="/imges/imgi_42_price-icon1.svg" alt="">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card mb-3 mt-1" style="width: 300px;;">
+                                    <div class="card-body d-flex">
+                                        <div>
+                                            <h5 class="card-title"> Patient today</h5>
+                                            <h5 class="card-text">80</h5>
+                                            <p class="text-danger"><i class="bi bi-arrow-down"></i></i>15% From Last
+                                                week
+                                            </p>
+                                        </div>
+                                        <div class="position-absolute top-0 bg-gray m-3 p-3 mt-4 end-0">
+                                            <img src="/imges/imgi_42_price-icon1.svg" alt="">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card mb-3 mt-1" style="width: 300px;;">
+                                    <div class="card-body d-flex">
+                                        <div>
+                                            <h5 class="card-title">Total Patients</h5>
+                                            <h5 class="card-text">978</h5>
+                                            <p class="text-success"><i class="bi bi-calendar3 "></i></i>15% From Last
+                                                week
+                                            </p>
+                                        </div>
+                                        <div class="position-absolute top-0 bg-gray m-3 p-3 mt-4 end-0">
+                                            <img src="/imges/imgi_44_price-icon3.svg" alt="">
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="w-100">
+                                <div class="card  ">
+                                    <div class="card-header d-flex justify-content-between">
+
+                                        <h5>Appointment</h5>
+                                        <h6 class="border p-2 text-gray">last 7 days <i
+                                                class="bi bi-chevron-down ps-2"></i></h6>
+                                    </div>
+
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class=" d-flex  ">
+                                                <img src="/imges/imgi_30_profile-01-DT2Z6e8O.jpg" width="60px" height="60px"
+                                                    alt="">
+                                                <div class=" ms-2">
+                                                    <p class="text-primary mb-0">#Apt0001</p>
+                                                    <h6 class="">Adrian Marshall</h6>
+                                                </div>
+                                            </div>
+                                            <div class="">
+                                                <p class="mb-1 "> p11 Nov 2025 10.45 AM</p>
+                                                <small
+                                                    class="text-white bg-primary px-2 w-50 text-center rounded-2">Generl</small>
+                                            </div>
+                                            <div class="">
+                                                <i class="bi bi-check-circle-fill text-success  "
+                                                    style="width: 30px ; height: 30px"></i>
+                                                <i class="bi bi-x-circle-fill text-danger"></i>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center mt-3">
+                                            <div class=" d-flex  ">
+                                                <img src="/imges/imgi_31_profile-02-CfwraHe7.jpg" width="60px" height="60px"
+                                                    alt="">
+                                                <div class=" ms-2">
+                                                    <p class="text-primary mb-0">#Apt0002</p>
+                                                    <h6 class="">Kelly Stevens</h6>
+                                                </div>
+                                            </div>
+                                            <div class="">
+                                                <p class="mb-1 "> 10 Nov 2025 11.00 AM</p>
+                                                <small
+                                                    class="text-white bg-primary px-2 w-50 text-center rounded-2">Clinic
+                                                    Consulting</small>
+                                            </div>
+                                            <div class="">
+                                                <i class="bi bi-check-circle-fill text-success  "
+                                                    style="width: 30px ; height: 30px"></i>
+                                                <i class="bi bi-x-circle-fill text-danger"></i>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center mt-3">
+                                            <div class=" d-flex  ">
+                                                <img src="/imges/imgi_32_profile-03-ComJhJvI.jpg" width="60px" height="60px"
+                                                    alt="">
+                                                <div class=" ms-2">
+                                                    <p class="text-primary mb-0">#Apt0003</p>
+                                                    <h6 class="">Samuel Anderson</h6>
+                                                </div>
+                                            </div>
+                                            <div class="">
+                                                <p class="mb-1 "> 03 Nov 2025 02.00 PM</p>
+                                                <small
+                                                    class="text-white bg-primary px-2 w-50 text-center rounded-2">Generl</small>
+                                            </div>
+                                            <div class="">
+                                                <i class="bi bi-check-circle-fill text-success  "
+                                                    style="width: 30px ; height: 30px"></i>
+                                                <i class="bi bi-x-circle-fill text-danger"></i>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center mt-3">
+                                            <div class=" d-flex  ">
+                                                <img src="/imges/imgi_33_profile-04-CEtoD4p6.jpg" width="60px" height="60px"
+                                                    alt="">
+                                                <div class=" ms-2">
+                                                    <p class="text-primary mb-0">#Apt0004</p>
+                                                    <h6 class="">Catherine Griffin</h6>
+                                                </div>
+                                            </div>
+                                            <div class="">
+                                                <p class="mb-1 "> 01 Nov 2025 04.00 PM</p>
+                                                <small
+                                                    class="text-white bg-primary px-2 w-50 text-center rounded-2">Clinic
+                                                    Consulting</small>
+                                            </div>
+                                            <div class="">
+                                                <i class="bi bi-check-circle-fill text-success  "
+                                                    style="width: 30px ; height: 30px"></i>
+                                                <i class="bi bi-x-circle-fill text-danger"></i>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center mt-3">
+                                            <div class=" d-flex  ">
+                                                <img src="/imges/imgi_34_profile-05-C4xc7dns.jpg" width="60px" height="60px"
+                                                    alt="">
+                                                <div class=" ms-2">
+                                                    <p class="text-primary mb-0">#Apt0005</p>
+                                                    <h6 class="">Robert Hutchinson</h6>
+                                                </div>
+                                            </div>
+                                            <div class="">
+                                                <p class="mb-1 "> 28 Oct 2025 05.30 PM</p>
+                                                <small
+                                                    class="text-white bg-primary px-2 w-50 text-center rounded-2">Generl</small>
+                                            </div>
+                                            <div class="">
+                                                <i class="bi bi-check-circle-fill text-success  "
+                                                    style="width: 30px ; height: 30px"></i>
+                                                <i class="bi bi-x-circle-fill text-danger"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div>
+                            <div>
+                                <div class="d-flex w-100">
+                                    <div class="card mb-3 mt-3 h-75">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between align-items-center m">
+                                                <h6>Weekly Overview</h6>
+                                                <h6>Mar 14 - Mar 21</h6>
+                                            </div>
+                                            <div class="d-flex mt-5">
+                                                <h6 class="me-3">Revenue</h6>
+                                                <h6> Appointments</h6>
+                                            </div>
+                                            <img src="/imges/download.svg" alt="">
+                                        </div>
+                                    </div>
+                                    <div>
+
+                                        <div class="card bg-primary    mb-3 mt-3 ms-4  " style="width: 35rem;">
+                                            <div class="card-body">
+                                                <h5 class=" text-white mb-4">Upcoming Appointment</h5>
+                                                <div>
+                                                    <div class=" d-flex  justify-content-between ">
+                                                        <div class=" d-flex  ">
+
+                                                            <img src="/imges/imgi_34_profile-05-C4xc7dns.jpg" class="rounded-2"
+                                                                width="60px" height="60px" alt="">
+                                                            <div class=" ms-2 mt-2">
+                                                                <p class="text-white mb-0 ">#Apt0005</p>
+                                                                <h6 class=" text-white">Robert Hutchinson</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+
+                                                            <p class="mb-1 text-white "> General visit</p>
+                                                            <p class="mb-0 text-white ">Today, 10:45 AM</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="border-top  d-flex justify-content-between">
+                                                        <p class="text-white mt-3"><i
+                                                                class="bi bi-camera-video-fill pe-2"></i>Video
+                                                            Appointmen</p>
+                                                        <div class=" mt-3">
+                                                            <button
+                                                                class="me-1 btn bg-white rounded-pill  bx-3 by-2">Chat
+                                                                Now</button>
+                                                            <button class="me-1 btn bg-white rounded-pill  bx-3 by-2">
+                                                                start Appointment</button>
+                                                        </div>
+
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                        <div class="card mt-3  mb-3 ms-4">
+                                            <div class="card-header d-flex justify-content-between align-items-center">
+
+                                                <h4 class="">Recent Invoices</h4>
+                                                <a class="text-primary" href="#"> View All</a>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                                <div class=" d-flex p-2  ">
+                                                    <img src="/imges/imgi_30_profile-01-DT2Z6e8O.jpg" class="rounded-2"
+                                                        width="60px" height="60px" alt="">
+                                                    <div class=" ms-2">
+                                                        <h6 class=" mb-0WS ">Adrian</h6>
+                                                        <p class="text-primary mb-0">#Apt0001</p>
+                                                    </div>
+                                                </div>
+                                                <div class="">
+                                                    <p class="mb-0 ">Amount</p>
+                                                    <p> $450</p>
+                                                </div>
+                                                <div class="">
+                                                    <p class="mb-0 ">Paid On</p>
+                                                    <p>11 Nov 2025</p>
+                                                </div>
+                                                <div class=" bg-gray px-3 py-2 rounded-circle me-2 mb-2">
+                                                    <i class="bi bi-eye-fill"></i>
+                                                </div>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                                <div class=" d-flex p-2  ">
+                                                    <img src="/imges/imgi_31_profile-02-CfwraHe7.jpg" class="rounded-2"
+                                                        width="60px" height="60px" alt="">
+                                                    <div class=" ms-2">
+                                                        <h6 class=" mb-0WS ">Adrian</h6>
+                                                        <p class="text-primary mb-0">#Apt0001</p>
+                                                    </div>
+                                                </div>
+                                                <div class="">
+                                                    <p class="mb-0 ">Amount</p>
+                                                    <p> $450</p>
+                                                </div>
+                                                <div class="">
+                                                    <p class="mb-0 ">Paid On</p>
+                                                    <p>11 Nov 2025</p>
+                                                </div>
+                                                <div class=" bg-gray px-3 py-2 rounded-circle me-2 mb-2">
+                                                    <i class="bi bi-eye-fill"></i>
+                                                </div>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                                <div class=" d-flex p-2  ">
+                                                    <img src="/imges/imgi_32_profile-03-ComJhJvI.jpg" class="rounded-2"
+                                                        width="60px" height="60px" alt="">
+                                                    <div class=" ms-2">
+                                                        <h6 class=" mb-0WS ">Adrian</h6>
+                                                        <p class="text-primary mb-0">#Apt0001</p>
+                                                    </div>
+                                                </div>
+                                                <div class="">
+                                                    <p class="mb-0 ">Amount</p>
+                                                    <p> $450</p>
+                                                </div>
+                                                <div class="">
+                                                    <p class="mb-0 ">Paid On</p>
+                                                    <p>11 Nov 2025</p>
+                                                </div>
+                                                <div class=" bg-gray px-3 py-2 rounded-circle me-2 mb-2">
+                                                    <i class="bi bi-eye-fill"></i>
+                                                </div>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                                <div class=" d-flex p-2  ">
+                                                    <img src="/imges/imgi_33_profile-04-CEtoD4p6.jpg" class="rounded-2"
+                                                        width="60px" height="60px" alt="">
+                                                    <div class=" ms-2">
+                                                        <h6 class=" mb-0WS ">Adrian</h6>
+                                                        <p class="text-primary mb-0">#Apt0001</p>
+                                                    </div>
+                                                </div>
+                                                <div class="">
+                                                    <p class="mb-0 ">Amount</p>
+                                                    <p> $450</p>
+                                                </div>
+                                                <div class="">
+                                                    <p class="mb-0 ">Paid On</p>
+                                                    <p>11 Nov 2025</p>
+                                                </div>
+                                                <div class=" bg-gray px-3 py-2 rounded-circle me-2 mb-2">
+                                                    <i class="bi bi-eye-fill"></i>
+                                                </div>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                                <div class=" d-flex p-2  ">
+                                                    <img src="/imges/imgi_34_profile-05-C4xc7dns.jpg" class="rounded-2"
+                                                        width="60px" height="60px" alt="">
+                                                    <div class=" ms-2">
+                                                        <h6 class=" mb-0WS ">Adrian</h6>
+                                                        <p class="text-primary mb-0">#Apt0001</p>
+                                                    </div>
+                                                </div>
+                                                <div class="">
+                                                    <p class="mb-0 ">Amount</p>
+                                                    <p> $450</p>
+                                                </div>
+                                                <div class="">
+                                                    <p class="mb-0 ">Paid On</p>
+                                                    <p>11 Nov 2025</p>
+                                                </div>
+                                                <div class=" bg-gray px-3 py-2 rounded-circle me-2 mb-2">
+                                                    <i class="bi bi-eye-fill"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                    </div>
+
+                                </div>
+                                <div class="Recent-Patients py-4 my-3 p-3 rounded-3 border carda">
+                                    <div class="row justify-content-between align-items-center">
+                                        <div class="col-7 fw-bold">
+                                            <p>Recent Patients</p>
+                                        </div>
+                                        <div class="col-5 fw-semibold text-end">
+                                            <p class="text-decoration-underline text-primary">View All</p>
+                                        </div>
+                                        <hr>
+                                    </div>
+                                    <div class="row px-3 justify-content-around">
+                                        <div
+                                            class="Recent-patients-card col-xl-5 col-sm-12 p-2 rounded-3 my-1 bg-light">
+                                            <div class="" style="width: 50px; height: 50%;">
+                                                <img src="/imges/imgi_30_profile-01-DT2Z6e8O.jpg" alt="" width="100%">
+                                            </div>
+                                            <h6 class="pb-0">Adrian Marshall</h6>
+                                            <p class="text-primary p-0 pb-1 border-bottom" style="font-size: 11px;">
+                                                Patient
+                                                ID : P0001</p>
+                                            <p style="font-size: 11px;">Last Appointment 15 Mar 2025</p>
+                                        </div>
+                                        <div
+                                            class="Recent-patients-card col-xl-5 col-sm-12 p-2 pb-5 rounded-3 my-1 bg-light">
+                                            <div class="mb-0" style="width: 50px; height: 50%;">
+                                                <img src="/imges/imgi_31_profile-02-CfwraHe7.jpg" alt="" width="100%">
+                                            </div>
+                                            <h6 class="pb-0 ">KellySteven</h6>
+                                            <p class="text-primary p-0 pb-1 border-bottom" style="font-size: 11px;">
+                                                Patient
+                                                ID : P0002</p>
+                                            <p style="font-size: 11px;">Last Appointment 15 Mar 2025</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                     <div class="row justify-content-between">
+                        <div class="col-xl-6 ms-2 col-md-12 border rounded-3 mt-2 ">
+                            <div class="row justify-content-between align-items-center pt-2">
+                                <div class="col-7 fw-bold">
+                                    <p class="fs-5">Notifications</p>
+                                </div>
+                                <div class="col-5 fw-semibold text-end">
+                                    <p class="text-decoration-underline text-primary">View All</p>
+                                </div>
+                                <hr>
+                            </div>
+                            <div class="">
+                                <div class="d-flex  justify-content-center px-2 pt-2 ">
+                                    <div class=" me-2 mb-0">
+                                        <i class="bi bi-bell-fill bg-secondary-subtle p-3 rounded-3"
+                                            style="color: #6f42c1;"></i>
+                                    </div>
+                                    <div class="col-10 mx-0">
+                                        <p class="dash-notifecation mb-0">Booking Confirmed on 21 Mar 2025 10:30 AM</p>
+                                        <p class="mt-0">Just Now</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex  justify-content-center px-2 pt-2 ">
+                                    <div class=" me-2 mb-0">
+                                        <i class="bi bi-star-fill bg-secondary-subtle p-3 rounded-3 text-primary"></i>
+                                    </div>
+                                    <div class="col-10 mx-0">
+                                        <p class="dash-notifecation mb-0">Booking Confirmed on 21 Mar 2025 10:30 AM</p>
+                                        <p class="mt-0">Just Now</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex  justify-content-center px-2 pt-2 ">
+                                    <div class=" me-2 mb-0">
+                                        <i
+                                            class="bi bi-calendar2-check-fill bg-secondary-subtle p-3 rounded-3 text-danger"></i>
+                                    </div>
+                                    <div class="col-10 mx-0">
+                                        <p class="dash-notifecation mb-0">Booking Confirmed on 21 Mar 2025 10:30 AM</p>
+                                        <p class="mt-0">Just Now</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex  justify-content-center px-2 pt-2 ">
+                                    <div class=" me-2 mb-0">
+                                        <i
+                                            class="bi bi-cash bg-secondary-subtle p-3 rounded-3 text-warning"></i>
+                                    </div>
+                                    <div class="col-10 mx-0">
+                                        <p class="dash-notifecation mb-0">Booking Confirmed on 21 Mar 2025 10:30 AM</p>
+                                        <p class="mt-0">Just Now</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex  justify-content-center px-2 pt-2 ">
+                                    <div class="dash-notifecation  me-2 mb-0">
+                                        <i class="bi bi-star-fill bg-secondary-subtle p-3 rounded-3 text-primary"></i>
+
+                                    </div>
+                                    <div class="col-10 mx-0">
+                                        <p class="dash-notifecation mb-0">Booking Confirmed on 21 Mar 2025 10:30 AM</p>
+                                        <p class="mt-0">Just Now</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-5 col-md-12 border mt-2 rounded-3">
+                            <div class="col-12">
+                                <div class="mt-3 fw-bold">Clinics & Availability</div>
+                                <hr>
+                                <div class="col-12 container">
+                                    <div class="col-12 p-2 bg-light">
+                                        <div class="d-flex justify-content-center align-items-center">
+                                            <div class="me-2" style="width: 50px;height:50px;">
+                                                <img src="/imges/imgi_35_clinic-02-Dk-Adecs.jpg" alt=""
+                                                    class="w-100 rounded-3">
+                                            </div>
+                                            <div class="col-5 fw-semibold me-0">
+                                                <p>Sofi's Clinic</p>
+                                            </div>
+                                            <div class="col-4 fw-bold text-end">$900</div>
+                                        
+                                        </div>
+                                        <div class="d-flex bg-white p-3 mt-2 rounded-3">
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="me-5">
+                                                    <p>Tue <span class="text-muted">07:00AM-09:00PM</span></p>
+                                                    <p>Tue <span class="text-muted">07:00AM-09:00PM</span></p>
+                                                </div>
+                                                <div class=""><a href="#"
+                                                        class="text-decoration-underline text-black">Change</a></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 p-2 bg-light">
+                                        <div class="d-flex justify-content-center align-items-center">
+                                            <div class="me-2" style="width: 50px;height:50px;">
+                                                <img src="/imges/imgi_36_clinic-01-DaCJn46U.jpg" alt=""
+                                                    class="w-100 rounded-3">
+                                            </div>
+                                            <div class="col-5 fw-semibold me-0">
+                                                <p>Sofi's Clinic</p>
+                                            </div>
+                                            <div class="col-4 fw-bold text-end">$900</div>
+                                     
+                                        </div>
+                                        <div class="d-flex bg-white p-3 mt-2 rounded-3">
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="me-5">
+                                                    <p>Tue <span class="text-muted">07:00AM-09:00PM</span></p>
+                                                    <p>Tue <span class="text-muted">07:00AM-09:00PM</span></p>
+                                                </div>
+                                                <div class=""><a href="#"
+                                                        class="text-decoration-underline text-black">Change</a></div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ********************** page 2 ****************************** -->
+
+                    <div class="d-none">
+                        <div class=" justify-content-between align-items-center mt-3  w-100">
+                            <div class=" d-flex p-2 border-bottom justify-content-between ">
+                                <h3>Requests</h3>
+                                <h6 class="border p-2 text-gray">last 7 days <i class="bi bi-chevron-down ps-2"></i>
+                                </h6>
+
+
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-3 p-3 rounded-3 shadow-sm">
+
+                                <div class=" d-flex p-2  ">
+                                    <img src="/imges/imgi_30_profile-01-DT2Z6e8O.jpg" class="rounded-2" width="60px"
+                                        height="60px" alt="">
+                                    <div class=" ms-2">
+                                        <p class="text-primary mb-0">#Apt0001</p>
+                                        <div class="d-flex align-items-center">
+
+                                            <h6 class=" mb-0WS ">Adrian</h6><small
+                                                class="text-white bg-purple rounded-3 ms-2 px-2">new</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 "><i class="bi bi-stopwatch-fill"></i>11 Nov 2025 10.45 AM</p>
+                                    <h6>Consultation for Dental</h6>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 ">Type of Appointment</p>
+                                    <p> <i class="bi bi-camera-video-fill pe-2 text-primary"></i>Video Call</p>
+                                </div>
+                                <div class=" d-flex px-3 py-2  me-2 mb-2">
+                                    <p class="mb-0 fw-bold text-success border-right pe-2"><i
+                                            class="bi bi-check-lg"></i> Accepted</p>
+                                    <div class=" vr"> </div>
+                                    <p class="mb-0 fw-bold text-danger ps-2"><i class="bi bi-x-lg"></i>Rejected</p>
+
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-3 p-3 rounded-3 shadow-sm">
+
+                                <div class=" d-flex p-2  ">
+                                    <img src="/imges/imgi_31_profile-02-CfwraHe7.jpg" class="rounded-2" width="60px"
+                                        height="60px" alt="">
+                                    <div class=" ms-2">
+                                        <p class="text-primary mb-0">#Apt0002</p>
+                                        <div class="d-flex align-items-center">
+
+                                            <h6 class=" mb-0WS ">Kelly</h6><small
+                                                class="text-white bg-purple rounded-3 ms-2 px-2">new</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 "><i class="bi bi-stopwatch-fill"></i>11 Nov 2025 10.45 AM</p>
+                                    <h6>Consultation for Dental</h6>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 ">Type of Appointment</p>
+                                    <p> <i class="bi bi-camera-video-fill pe-2 text-primary"></i>Video Call</p>
+                                </div>
+                                <div class=" d-flex px-3 py-2  me-2 mb-2">
+                                    <p class="mb-0 fw-bold text-success border-right pe-2"><i
+                                            class="bi bi-check-lg"></i> Accepted</p>
+                                    <div class=" vr"> </div>
+                                    <p class="mb-0 fw-bold text-danger ps-2"><i class="bi bi-x-lg"></i>Rejected</p>
+
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-3 p-3 rounded-3 shadow-sm">
+
+                                <div class=" d-flex p-2  ">
+                                    <img src="/imges/imgi_32_profile-03-ComJhJvI.jpg" class="rounded-2" width="60px"
+                                        height="60px" alt="">
+                                    <div class=" ms-2">
+                                        <p class="text-primary mb-0">#Apt0003</p>
+                                        <div class="d-flex align-items-center">
+
+                                            <h6 class=" mb-0WS ">Samuel</h6><small
+                                                class="text-white bg-purple rounded-3 ms-2 px-2">new</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 "><i class="bi bi-stopwatch-fill"></i>11 Nov 2025 10.45 AM</p>
+                                    <h6>Consultation for Dental</h6>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 ">Type of Appointment</p>
+                                    <p> <i class="bi bi-camera-video-fill pe-2 text-primary"></i>Video Call</p>
+                                </div>
+                                <div class=" d-flex px-3 py-2  me-2 mb-2">
+                                    <p class="mb-0 fw-bold text-success border-right pe-2"><i
+                                            class="bi bi-check-lg"></i> Accepted</p>
+                                    <div class=" vr"> </div>
+                                    <p class="mb-0 fw-bold text-danger ps-2"><i class="bi bi-x-lg"></i>Rejected</p>
+
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-3 p-3 rounded-3 shadow-sm">
+
+                                <div class=" d-flex p-2  ">
+                                    <img src="/imges/imgi_33_profile-04-CEtoD4p6.jpg" class="rounded-2" width="60px"
+                                        height="60px" alt="">
+                                    <div class=" ms-2">
+                                        <p class="text-primary mb-0">#Apt0004</p>
+                                        <div class="d-flex align-items-center">
+
+                                            <h6 class=" mb-0WS ">Andereya</h6><small
+                                                class="text-white bg-purple rounded-3 ms-2 px-2">new</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 "><i class="bi bi-stopwatch-fill"></i>11 Nov 2025 10.45 AM</p>
+                                    <h6>Consultation for Dental</h6>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 ">Type of Appointment</p>
+                                    <p> <i class="bi bi-camera-video-fill pe-2 text-primary"></i>Video Call</p>
+                                </div>
+                                <div class=" d-flex px-3 py-2  me-2 mb-2">
+                                    <p class="mb-0 fw-bold text-success border-right pe-2"><i
+                                            class="bi bi-check-lg"></i> Accepted</p>
+                                    <div class=" vr"> </div>
+                                    <p class="mb-0 fw-bold text-danger ps-2"><i class="bi bi-x-lg"></i>Rejected</p>
+
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-3 p-3 rounded-3 shadow-sm">
+
+                                <div class=" d-flex p-2  ">
+                                    <img src="/imges/imgi_34_profile-05-C4xc7dns.jpg" class="rounded-2" width="60px"
+                                        height="60px" alt="">
+                                    <div class=" ms-2">
+                                        <p class="text-primary mb-0">#Apt0005</p>
+                                        <div class="d-flex align-items-center">
+
+                                            <h6 class=" mb-0WS ">Adrian</h6><small
+                                                class="text-white bg-purple rounded-3 ms-2 px-2">new</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 "><i class="bi bi-stopwatch-fill"></i>11 Nov 2025 10.45 AM</p>
+                                    <h6>Consultation for Dental</h6>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 ">Type of Appointment</p>
+                                    <p> <i class="bi bi-camera-video-fill pe-2 text-primary"></i>Video Call</p>
+                                </div>
+                                <div class=" d-flex px-3 py-2  me-2 mb-2">
+                                    <p class="mb-0 fw-bold text-success border-right pe-2"><i
+                                            class="bi bi-check-lg"></i> Accepted</p>
+                                    <div class=" vr"> </div>
+                                    <p class="mb-0 fw-bold text-danger ps-2"><i class="bi bi-x-lg"></i>Rejected</p>
+
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-center align-items-center mt-3 p-3 rounded-3 ">
+                                <button class="border bg-white rounded-3 py-2 px-3"> Lord More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ******** page3 ********** -->
+                    <div class=" d-none">
+                        <div class="p-3">
+                            <div class="d-flex justify-content-between align-items-center mt-3 p-3 rounded-3 shadow-sm">
+
+                                <div class=" d-flex p-2  ">
+                                    <img src="/imges/imgi_32_profile-03-ComJhJvI.jpg" class="rounded-2" width="60px"
+                                        height="60px" alt="">
+                                    <div class=" ms-2">
+                                        <p class="text-primary mb-0">#Apt0003</p>
+                                        <div class="d-flex align-items-center">
+
+                                            <h6 class=" mb-0WS ">Samuel</h6><small
+                                                class="text-white bg-purple rounded-3 ms-2 px-2">new</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 "><i class="bi bi-stopwatch-fill"></i>11 Nov 2025 10.45 AM</p>
+                                    <h6>Consultation for Dental</h6>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 ">Type of Appointment</p>
+                                    <p> <i class="bi bi-camera-video-fill pe-2 text-primary"></i>Video Call</p>
+                                </div>
+                                <div class=" d-flex px-3 py-2  me-2 mb-2">
+                                    <p class="mb-0 fw-bold text-success border-right pe-2"><i
+                                            class="bi bi-check-lg"></i> Accepted</p>
+                                    <div class=" vr"> </div>
+                                    <p class="mb-0 fw-bold text-danger ps-2"><i class="bi bi-x-lg"></i>Rejected</p>
+
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-3 p-3 rounded-3 shadow-sm">
+
+                                <div class=" d-flex p-2  ">
+                                    <img src="/imges/imgi_32_profile-03-ComJhJvI.jpg" class="rounded-2" width="60px"
+                                        height="60px" alt="">
+                                    <div class=" ms-2">
+                                        <p class="text-primary mb-0">#Apt0003</p>
+                                        <div class="d-flex align-items-center">
+
+                                            <h6 class=" mb-0WS ">Samuel</h6><small
+                                                class="text-white bg-purple rounded-3 ms-2 px-2">new</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 "><i class="bi bi-stopwatch-fill"></i>11 Nov 2025 10.45 AM</p>
+                                    <h6>Consultation for Dental</h6>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 ">Type of Appointment</p>
+                                    <p> <i class="bi bi-camera-video-fill pe-2 text-primary"></i>Video Call</p>
+                                </div>
+                                <div class=" d-flex px-3 py-2  me-2 mb-2">
+                                    <p class="mb-0 fw-bold text-success border-right pe-2"><i
+                                            class="bi bi-check-lg"></i> Accepted</p>
+                                    <div class=" vr"> </div>
+                                    <p class="mb-0 fw-bold text-danger ps-2"><i class="bi bi-x-lg"></i>Rejected</p>
+
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-3 p-3 rounded-3 shadow-sm">
+
+                                <div class=" d-flex p-2  ">
+                                    <img src="/imges/imgi_32_profile-03-ComJhJvI.jpg" class="rounded-2" width="60px"
+                                        height="60px" alt="">
+                                    <div class=" ms-2">
+                                        <p class="text-primary mb-0">#Apt0003</p>
+                                        <div class="d-flex align-items-center">
+
+                                            <h6 class=" mb-0WS ">Samuel</h6><small
+                                                class="text-white bg-purple rounded-3 ms-2 px-2">new</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 "><i class="bi bi-stopwatch-fill"></i>11 Nov 2025 10.45 AM</p>
+                                    <h6>Consultation for Dental</h6>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 ">Type of Appointment</p>
+                                    <p> <i class="bi bi-camera-video-fill pe-2 text-primary"></i>Video Call</p>
+                                </div>
+                                <div class=" d-flex px-3 py-2  me-2 mb-2">
+                                    <p class="mb-0 fw-bold text-success border-right pe-2"><i
+                                            class="bi bi-check-lg"></i> Accepted</p>
+                                    <div class=" vr"> </div>
+                                    <p class="mb-0 fw-bold text-danger ps-2"><i class="bi bi-x-lg"></i>Rejected</p>
+
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-3 p-3 rounded-3 shadow-sm">
+
+                                <div class=" d-flex p-2  ">
+                                    <img src="/imges/imgi_32_profile-03-ComJhJvI.jpg" class="rounded-2" width="60px"
+                                        height="60px" alt="">
+                                    <div class=" ms-2">
+                                        <p class="text-primary mb-0">#Apt0003</p>
+                                        <div class="d-flex align-items-center">
+
+                                            <h6 class=" mb-0WS ">Samuel</h6><small
+                                                class="text-white bg-purple rounded-3 ms-2 px-2">new</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 "><i class="bi bi-stopwatch-fill"></i>11 Nov 2025 10.45 AM</p>
+                                    <h6>Consultation for Dental</h6>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 ">Type of Appointment</p>
+                                    <p> <i class="bi bi-camera-video-fill pe-2 text-primary"></i>Video Call</p>
+                                </div>
+                                <div class=" d-flex px-3 py-2  me-2 mb-2">
+                                    <p class="mb-0 fw-bold text-success border-right pe-2"><i
+                                            class="bi bi-check-lg"></i> Accepted</p>
+                                    <div class=" vr"> </div>
+                                    <p class="mb-0 fw-bold text-danger ps-2"><i class="bi bi-x-lg"></i>Rejected</p>
+
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-3 p-3 rounded-3 shadow-sm">
+
+                                <div class=" d-flex p-2  ">
+                                    <img src="/imges/imgi_32_profile-03-ComJhJvI.jpg" class="rounded-2" width="60px"
+                                        height="60px" alt="">
+                                    <div class=" ms-2">
+                                        <p class="text-primary mb-0">#Apt0003</p>
+                                        <div class="d-flex align-items-center">
+
+                                            <h6 class=" mb-0WS ">Samuel</h6><small
+                                                class="text-white bg-purple rounded-3 ms-2 px-2">new</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 "><i class="bi bi-stopwatch-fill"></i>11 Nov 2025 10.45 AM</p>
+                                    <h6>Consultation for Dental</h6>
+                                </div>
+                                <div class="">
+                                    <p class="mb-0 ">Type of Appointment</p>
+                                    <p> <i class="bi bi-camera-video-fill pe-2 text-primary"></i>Video Call</p>
+                                </div>
+                                <div class=" d-flex px-3 py-2  me-2 mb-2">
+                                    <p class="mb-0 fw-bold text-success border-right pe-2"><i
+                                            class="bi bi-check-lg"></i> Accepted</p>
+                                    <div class=" vr"> </div>
+                                    <p class="mb-0 fw-bold text-danger ps-2"><i class="bi bi-x-lg"></i>Rejected</p>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+
+
+        </section>
+        <section class="footer mt-5 bg-big ">
+            <div class="container d-flex gap-3 pb-5  ">
+                <div class="col-8  d-flex">
+                    <div class="px-5">
+                        <ul class="list-unstyled">
+                            <h5 class="fw-bold mt-5">Company</h5>
+                            <li class="py-2"> <a href="#"class="text-decoration-none text-gray ">About</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray ">Features</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray ">Works</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Careers</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Locations</a> </li>
+
+                        </ul>
+                    </div>
+                    <div class="px-5">
+                        <ul class="list-unstyled">
+                            <h5 class="fw-bold mt-5">Treatments</h5>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Dental</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Cardiac</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Spinal Cord</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Hair Growth</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Anemia & Disorder</a>
+                            </li>
+
+                        </ul>
+                    </div>
+                    <div class="px-5">
+                        <ul class="list-unstyled">
+                            <h5 class="fw-bold mt-5">Specialities</h5>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Transplant</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Cardiologist</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Oncology</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Pediatrics</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Gynacology</a> </li>
+
+                        </ul>
+                    </div>
+                    <div class="px-5">
+                        <ul class="list-unstyled">
+                            <h5 class="fw-bold mt-5">Utilites</h5>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Pricing</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Contact</a> </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Request A Quote</a>
+                            </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Premium Membership</a>
+                            </li>
+                            <li class="py-2"> <a href="#" class="text-decoration-none text-gray">Integrations</a> </li>
+
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-4 ">
+                    <h5 class="fw-bold mt-5">Newsletter</h5>
+
+                    <div class="pt-3">
+                        <p>Subscribe & Stay Updated from the Doccure</p>
+                        <div class="input-group mb-3">
+                            <input type="text" class="form-control" placeholder="Recipient’s username"
+                                aria-label="Recipient’s username" aria-describedby="button-addon2">
+                            <button class=" btn btn-primary " type="button" id="button-addon2">Button</button>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mt-2">Connect With Us</h5>
+
+                            <ul class="a">
+                                <li class="b">
+                                    <a href="#">
+                                        <i class="fab fa-facebook-f icon " style="width: 30px; height: 30px;"></i> </a>
+                                </li>
+                                <li class="b">
+                                    <a href="#"><i class="fab fa-twitter icon"></i></a>
+                                </li>
+                                <li class="b">
+                                    <a href="#"><i class="fab fa-linkedin-in icon"></i></a>
+                                </li>
+                                <li class="b">
+                                    <a href="#"><i class="fab fa-google-plus-g icon"></i></a>
+                                </li>
+                            </ul>
+
+                        </div>
+
+
+
+
+
+
+
+
+
+
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom text-center bg-footer py-3 mt-4">
+                <div class="container ">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <div class="col-7 text-md-start text-center w-25">
+                            <p class="mb-0 text-gray">Copyright © 2025 Doccure. All Rights Reserved</p>
+                        </div>
+                        <div class="col-3 text-md-end text-center w-35 flex-nowrap list-unstyled ">
+                            <a class="text-gray text-decoration-none" href="#">Legal Notice</a>
+                            <a class="text-gray text-decoration-none" href="#"><i
+                                    class="bi bi-dot text-primary  "></i>Privacy Policy</a>
+                            <a class="text-gray text-decoration-none" href="#"><i
+                                    class="bi bi-dot text-primary  "></i>Refund
+                                Policy</a>
+                        </div>
+                        <div class=" d-flex w-25">
+                            <img src="/imges/imgi_42_card-01.svg" class="pe-1" alt="Visa">
+                            <img src="/imges/imgi_43_card-02.svg" class="pe-1" alt="Amex">
+                            <img src="/imges/imgi_44_card-03.svg" class="pe-1" alt="Discover">
+                            <img src="/imges/imgi_45_card-04.svg" class="pe-1" alt="Mastercard">
+                            <img src="/imges/imgi_46_card-05.svg" class="pe-1" alt="Stripe">
+                            <img src="/imges/imgi_47_card-06.svg" class="pe-1" alt="Paypal">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+        </section>
+
+
+
+
+
+
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="dash_board.js"></script>
+</body>
+
+</html>
